@@ -4,6 +4,8 @@
 
 Tells you where a Nether portal really leads and where to build the other side.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Stand near a portal and see the exact spot in the other dimension where its partner belongs.
