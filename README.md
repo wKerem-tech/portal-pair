@@ -37,7 +37,7 @@ The game divides your Overworld coordinates by 8 (or multiplies Nether coordinat
 
 ## Build
 
-`./gradlew build` needs Java 25 (the mod itself runs on Java 21) and puts the jar in `build/libs`. `./gradlew runClientGameTest` starts the real game and plays through the mod; the same test runs on every push.
+`./gradlew build` needs Java 25 for Gradle and Java 21 for the mod, and puts the jar in `build/libs`. `./gradlew runClientGameTest` starts the real game and plays through the mod; the same test runs on every push.
 
 ## License
 
