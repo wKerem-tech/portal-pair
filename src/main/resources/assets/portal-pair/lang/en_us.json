@@ -1,0 +1,16 @@
+{
+  "key.category.portal-pair.main": "Portal Pair",
+  "key.portal-pair.open": "Open portal list",
+  "portal-pair.title": "Nether portals",
+  "portal-pair.search": "Coordinates, like 800 64 -240",
+  "portal-pair.empty": "No portals seen yet. Walk past one, or type coordinates above.",
+  "portal-pair.overworld": "Overworld",
+  "portal-pair.nether": "Nether",
+  "portal-pair.partner": "%s side: %s",
+  "portal-pair.links": "Leads to the portal at %s",
+  "portal-pair.new": "No portal seen there: a new one will be made",
+  "portal-pair.crossed": "Crossed: that portal leads back to %s",
+  "portal-pair.back": "Way back is fine",
+  "portal-pair.from": "From the %s",
+  "portal-pair.to": "%s: %s"
+}

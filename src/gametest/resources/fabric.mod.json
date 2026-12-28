@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-pair-test",
+  "version": "1.0.0",
+  "name": "Portal Pair play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.portalpair.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "portal-pair": "*"
+  }
+}

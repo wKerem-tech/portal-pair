@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-pair",
+  "version": "${version}",
+  "name": "Portal Pair",
+  "description": "Tells you where a Nether portal really leads and where to build the other side.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/portal-pair",
+    "sources": "https://github.com/wKerem-tech/portal-pair",
+    "issues": "https://github.com/wKerem-tech/portal-pair/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/portal-pair/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.portalpair.PortalPair"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
