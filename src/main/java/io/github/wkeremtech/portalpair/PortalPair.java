@@ -188,8 +188,9 @@ public final class PortalPair implements ClientModInitializer {
         if (lines.isEmpty() || mc.player == null || mc.options.hideGui || mc.getDebugOverlay().showDebugScreen()) return;
         int width = 0;
         for (Component line : lines) width = Math.max(width, mc.font.width(line));
-        g.fill(4, 4, 18 + width, 10 + lines.size() * 11, 0x90101418);
-        g.fill(4, 4, 6, 10 + lines.size() * 11, warn ? 0xFFFF7A6B : 0xFF9B5CF0);
-        for (int i = 0; i < lines.size(); i++) g.drawString(mc.font, lines.get(i), 11, 8 + i * 11, i == 0 ? 0xFFD9B8FF : 0xFFFFFFFF);
+        // Below the first line of the corner, where clocks and coordinates of other mods like to be.
+        g.fill(4, 26, 18 + width, 32 + lines.size() * 11, 0x90101418);
+        g.fill(4, 26, 6, 32 + lines.size() * 11, warn ? 0xFFFF7A6B : 0xFF9B5CF0);
+        for (int i = 0; i < lines.size(); i++) g.drawString(mc.font, lines.get(i), 11, 30 + i * 11, i == 0 ? 0xFFD9B8FF : 0xFFFFFFFF);
     }
 }
