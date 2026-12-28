@@ -8,7 +8,7 @@
   "portal-pair.nether": "Nether",
   "portal-pair.partner": "%s tarafı: %s",
   "portal-pair.links": "%s konumundaki portala çıkar",
-  "portal-pair.new": "Orada görülen portal yok: yenisi oluşur",
+  "portal-pair.new": "Orada henüz portal görülmedi",
   "portal-pair.crossed": "Çapraz: o portal seni %s konumuna geri götürür",
   "portal-pair.back": "Dönüş yolu doğru",
   "portal-pair.from": "%s konumundan",

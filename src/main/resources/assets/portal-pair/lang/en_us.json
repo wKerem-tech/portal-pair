@@ -8,7 +8,7 @@
   "portal-pair.nether": "Nether",
   "portal-pair.partner": "%s side: %s",
   "portal-pair.links": "Leads to the portal at %s",
-  "portal-pair.new": "No portal seen there: a new one will be made",
+  "portal-pair.new": "No portal seen there yet",
   "portal-pair.crossed": "Crossed: that portal leads back to %s",
   "portal-pair.back": "Way back is fine",
   "portal-pair.from": "From the %s",
